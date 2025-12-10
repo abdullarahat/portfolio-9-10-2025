@@ -1,0 +1,328 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+bodey{
+
+    background-color: #FFFEFA;
+}
+
+/* common class */
+
+.btn{
+
+    background-color: #872BFF;
+    padding:  14px 30px;
+letter-spacing: 14;
+    border: 2px solid white;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    /* flood-color: white; */
+    color: white;
+    cursor: pointer;
+    margin-right: 20px;
+/* line-height: ; */
+    box-shadow: 0 11px 32px 0 #8C8C8C;
+}
+
+.btn:hover{
+
+      background-color: #FFFFFF;
+      color: black;
+       border: 2px solid #872BFF;
+       
+}
+
+
+.btncv:hover{
+
+    background-color: #872BFF;
+     color: white;
+  border: 2px solid white;
+}
+.btncv{
+
+letter-spacing: 14;
+     background-color: #FFFFFF;
+    padding:   13px 29px;
+    /* opacity: 100%; */
+    border: 2px solid #872BFF;
+    /* border-color: #872BFF; */
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    /* flood-color: white; */
+    color: black;
+    cursor: pointer;
+   margin-left: 20px;
+   gap: 10px;
+    box-shadow: 0 4px 4px 0 #000000;
+    
+   
+}
+
+.btnwhite{
+    background-color: white;
+    color: black;
+}
+
+#hero{
+
+    /* border: none;
+    border-radius: 30px; */
+
+    /* margin: ; */
+    /* padding: ; */
+    padding-top: 60px;
+    margin-bottom: 150px;
+    /* background-image: url("image/Hero-bg.png"); */
+
+    background: url("image/Hero-bg.png");
+    background-size:500px;
+}
+
+#hero-button{
+
+    display: flex;
+}
+
+#container{
+
+     width: 87.5%;
+      margin: 0 auto;
+     justify-content: space-between;
+    
+}
+
+#hero-container{
+
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+    width: 87.5%;
+    /* background-color: chartreuse; */
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin: 0 auto;
+    padding-right: 20px;
+}
+
+#hero-content{
+
+    padding-bottom: 100px;
+
+
+
+}
+
+#hero-content h1{
+
+    font-size: 49px;
+    margin-bottom: 30px;
+
+
+}
+
+#hero-content h1 span{
+
+    color: #872BFF;
+}
+
+
+#hero-content p{
+
+    font-size: 16px;
+    color: #8A8A8A;
+    font-weight: 500;
+    line-height: 26px;
+    margin-bottom: 30px;
+}
+
+#hero-image{
+
+    width: 540px;
+    /* height: ; */
+    vertical-align: middle;
+}
+
+#skill{
+    margin-bottom: 150px;
+}
+
+#projects{
+
+    margin-bottom: 150px;
+}
+
+.projectcard{
+
+padding: 48px;
+background-color: #FFFFFF;
+border: 1px solid #872BFF;
+border-radius: 20px;
+display: flex;
+gap: 35px;
+align-items: center;
+margin-bottom: 60px;
+
+}
+
+
+.projectimg img{
+
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 4px 4px 0 #00000025;;
+}
+
+.rpjectcontent h2{
+
+    font-size: 35px;
+    height: 40px;
+    width: 732px;
+
+
+
+}
+
+
+.rpjectcontent p {
+
+    color: #0E0E0E99;
+    
+
+}
+
+.rpjectcontent *{
+
+    margin-bottom: 20px;
+
+
+}
+
+.cardbox{
+
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 70px;
+}
+
+.card{
+background-color: #FFFFFF;
+/* border: 1px solid rgb(196, 196, 196); */
+padding: 40px;
+text-align: center;
+width: 364px;
+height: 372px;
+box-shadow: 0 4px 4px #00000025;
+border-radius: 16px;
+}
+
+.card h3{
+
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 36px;
+    color: #0D1321;
+}
+
+.card p{
+
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 26px;
+    color: #0D1321;
+}
+
+
+.card a{
+
+    
+    font-size: 16px;
+    font-weight:bold;
+    line-height: auto;
+    color: #0D1321;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card *{
+    margin-bottom: 20px;
+}
+
+.heading{
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.heading h4{
+
+field-sizing: 24px;
+text-transform: uppercase;
+letter-spacing: 4px;
+color: #6A14DA;
+font-weight: bold;
+margin-bottom: 20px;
+}
+
+.heading h2{
+
+field-sizing: 44px;
+font-weight: bold;
+}
+
+#experience{
+
+    margin-bottom: 150px;
+}
+
+
+.companycard{
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.brands{
+
+    padding: 50px;
+    box-shadow: 0 4px 4px 0 #00000025;
+    border-radius: 15px;
+}
+
+.btncontainer{
+
+    text-align: center;
+    padding: 50px 0;
+}
+
+
+
+
+
+
+
+
+
+
